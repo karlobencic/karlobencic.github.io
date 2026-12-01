@@ -27,48 +27,10 @@
   },
   "work": [
     {
-      "name": "NextLevel Dev",
-      "url": "https://nextlevel.dev",
-      "position": "Software Consultant / Freelance",
-      "startDate": "2023-01-01",
-      "endDate": "",
-      "summary": "Leading strategic software development projects across web, mobile, and cloud platforms while providing technical leadership and consulting services. Specializing in enterprise-grade solutions using .NET ecosystem, modern web technologies, and cloud platforms. Focus on microservices architecture, AI integration, and following industry best practices while promoting a culture of continuous learning and innovation.",
-      "keywords": [
-        "Azure",
-        "AWS",
-        "Vercel",
-        "Microservices",
-        "Software Architecture",
-        "Solution Architecture",
-        "Mobile",
-        "DevOps",
-        "AI",
-        ".NET Core",
-        "Angular",
-        "React",
-        "React Native",
-        "Next.js",
-        "Unity",
-        "Langflow",
-        "LangChain",
-        "Docker",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "highlights": [
-        "Delivering end-to-end software solutions for clients across Belgium, Netherlands, Germany, United Kingdom, United States of America and Croatia - from architecture and development to deployment and maintenance",
-        "Building AI-powered products integrating LLMs, RAG pipelines, vector databases, and custom MCP servers using LangChain, LangGraph, and AI SDK",
-        "Architecting microservices systems with .NET Core, React, and Next.js deployed on Azure, AWS, and Vercel",
-        "Developing cross-platform mobile applications with React Native and Expo, including government and court system integrations",
-        "Providing technical leadership, code reviews, and mentorship across multiple concurrent projects"
-      ],
-      "location": "Zagreb, Croatia"
-    },
-    {
       "name": "PwC",
       "url": "https://www.pwc.com",
-      "position": "Senior AI Engineer",
-      "startDate": "2025-06-01",
+      "position": "Senior AI Engineer (Contract)",
+      "startDate": "2025-07-01",
       "endDate": "",
       "summary": "Core AI team member on SDLC Launch, PwC's AI-native engineering platform that unifies requirements, UI generation, code intelligence and autonomous software delivery into one product.",
       "keywords": [
@@ -109,46 +71,9 @@
       "location": "Prague, Czech Republic"
     },
     {
-      "name": "AI Solutio GmbH",
-      "url": "https://cleverqm.de",
-      "position": "Founding Engineer / Software Architect",
-      "startDate": "2025-05-01",
-      "endDate": "",
-      "summary": "Founding engineer and architect of CleverQM, an AI-native EHS, medical device compliance, and quality management SaaS platform for German medical and dental practices. Architected the greenfield platform automating workplace risk assessments, hazardous substance registers, medical device reprocessing, and staff training.",
-      "keywords": [
-        "TypeScript",
-        "Next.js",
-        "React",
-        "AI SDK",
-        "AI Agents",
-        "Vercel AI Gateway",
-        "MCP",
-        "Supabase",
-        "PostgreSQL",
-        "PGVector",
-        "TanStack Query",
-        "Tailwind",
-        "Python",
-        "Whisper",
-        "Microsoft Presidio",
-        "Stripe",
-        "WhatsApp Flows"
-      ],
-      "highlights": [
-        "Architected a platform unifying an internal AI ops workbench, a multi-tenant LMS, a public marketing/checkout platform with Stripe, and a standalone MCP server",
-        "Built autonomous agents on durable Vercel Workflows with human-in-the-loop pause/resume hooks and Supabase Realtime state sync for Safety Data Sheet (SDS) extraction and medical device intake",
-        "Engineered a medical device risk classification and reprocessing module that evaluates manufacturer IFUs against location-specific equipment to generate reprocessing procedures, backed by headless Chromium + SingleFile archival of cited web/PDF sources",
-        "Designed a context-engineered risk assessment wizard and bulk generation pipeline producing workplace hazards and STOP protective measures, routed through Vercel AI Gateway with multi-provider fallbacks, Zero Data Retention (ZDR), and local LLM support",
-        "Implemented cross-lingual semantic deduplication using PGVector (OpenAI embeddings + canonicalization) alongside deterministic concentration and manufacturer compatibility rules across the substance and device registries",
-        "Built a GPU-accelerated FastAPI microservice wrapping Whisper (with OpenAI fallback) and Microsoft Presidio + Flair NER for medical PII redaction, plus client-side FFmpeg WASM audio chunking for automated 5-language LMS quiz generation",
-        "Designed a custom passwordless LMS authentication system, cascading PDF certificate workflows, and encrypted WhatsApp Business Flows"
-      ],
-      "location": "Stuttgart, Germany"
-    },
-    {
       "name": "TrustNXT GmbH",
       "url": "https://trustnxt.com",
-      "position": "Founding Engineer",
+      "position": "Founding Engineer (Contract)",
       "startDate": "2024-08-01",
       "endDate": "2026-10-31",
       "summary": "Founding full-stack engineer delivering TrustNXT's first C2PA-based trust infrastructure for authenticating digital media. Bootstrapped AWS serverless foundations from scratch, shipped Web/Android/iOS SDKs, a React Native whitelabel app, and multi-tenant backends used in insurer pilots, with recent focus on AI deep research, context engineering, and NVIDIA edge verification.",
@@ -188,7 +113,7 @@
     {
       "name": "Jobmatix B.V.",
       "url": "https://jobmatix.com",
-      "position": "Solution Architect / DevOps Engineer",
+      "position": "Solution Architect / DevOps Engineer (Contract)",
       "startDate": "2023-09-01",
       "endDate": "2025-01-31",
       "summary": "As a solution architect and a DevOps engineer, I led migration from monolith to cloud-based microservices architecture on AWS, implementing DevOps practices and AI-powered solutions to drive performance, reliability, and scalability while ensuring cost-effectiveness.",
@@ -208,12 +133,12 @@
         "LangChain",
         "Langflow",
         "Airbyte",
-        "Github Actions"
+        "GitHub Actions"
       ],
       "highlights": [
         "Led migration of monolith system to cloud-based microservices on AWS, with a strategic roadmap ensuring zero disruption to operations",
         "Architected CI/CD pipelines with GitHub Actions and infrastructure as code, implementing zero-downtime deployments",
-        "Built AI-powered solutions with Langflow and LangChain, including pipeline analytics and cost tracking with Langsmith",
+        "Built AI-powered solutions with Langflow and LangChain, including pipeline analytics and cost tracking with LangSmith",
         "Deployed Airbyte for data ingestion and transformation pipelines",
         "Established code quality, security, and scalability best practices while mentoring the development team"
       ],
@@ -325,11 +250,12 @@
     },
     {
       "name": "NextLevel Dev (self-employed)",
+      "url": "https://nextlevel.dev",
       "position": "Unity Game Developer",
       "startDate": "2013-12-31",
       "endDate": "2020-01-31",
       "summary": "Cross-platform game development implementing own ideas and solutions",
-      "keywords": ["Unity", "C#", "WebGL", "Android", "iOS", "PC", "Three.js", "PHP", "Go", "Nest.js"],
+      "keywords": ["Unity", "C#", "WebGL", "Android", "iOS", "PC", "Three.js", "PHP", "Go"],
       "highlights": [
         "Founded and managed a dedicated development team for game development",
         "Developed and published over 20 web, mobile and PC games with over 5 million players in total",
@@ -412,7 +338,7 @@
   "skills": [
     {
       "name": "AI & ML",
-      "keywords": ["LangChain", "LangGraph", "RAG Pipelines", "Vector Databases", "PGVector", "Prompt Engineering", "Context Engineering", "AI SDK", "Langflow", "MCP", "LLM Integration"]
+      "keywords": ["LangChain", "LangGraph", "RAG", "Vector Databases", "PGVector", "AI SDK", "Prompt Engineering", "Context Engineering", "Langflow", "MCP", "Agentic Workflows", "LLM Integration"]
     },
     {
       "name": "Software Architecture",
@@ -429,7 +355,7 @@
         "REST API",
         "GraphQL",
         "Angular",
-        "Nest.js",
+        "NestJS",
         "Tailwind",
         "TanStack",
         "Web3.js",
@@ -439,11 +365,11 @@
     },
     {
       "name": "Cloud & DevOps",
-      "keywords": ["Azure", "AWS", "Vercel", "Docker", "Kubernetes", "CI/CD", "Terraform", "AWS CDK", "SST", "GitHub Actions", "Azure DevOps", "GCP", "Helm"]
+      "keywords": ["Azure", "AWS", "Vercel", "Docker", "Kubernetes", "CI/CD", "Terraform", "AWS CDK", "SST", "GCP", "Helm", "GitHub Actions", "Azure DevOps"]
     },
     {
       "name": "Programming Languages",
-      "keywords": ["C#", ".NET", "JavaScript", "TypeScript", "Java", "Unity", "PHP", "Go", "Python"]
+      "keywords": ["C#", ".NET",  "Java", "JavaScript", "TypeScript","Unity", "PHP", "Go", "Python"]
     },
     {
       "name": "Mobile Development",
@@ -451,11 +377,11 @@
     },
     {
       "name": "Security & Trust",
-      "keywords": ["C2PA", "PKI", "HMAC", "JWT", "OAuth", "Keycloak", "eIDAS", "Sigstore", "in-toto", "Cosign"]
+      "keywords": ["C2PA", "PKI", "HMAC", "JWT", "OAuth", "Keycloak", "eIDAS", "Sigstore", "Cosign"]
     },
     {
       "name": "Database Technologies",
-      "keywords": ["SQL", "NoSQL", "MSSQL", "PostgreSQL", "Supabase", "MongoDB", "Redis", "AWS RDS", "DynamoDB", "PGVector", "Prisma"]
+      "keywords": ["SQL", "NoSQL", "MSSQL", "PostgreSQL", "Supabase", "MongoDB", "Redis", "Prisma", "AWS RDS", "DynamoDB"]
     }
   ],
   "languages": [
@@ -484,8 +410,41 @@
   "references": [],
   "projects": [
     {
+      "name": "CleverQM (AI Solutio GmbH)",
+      "summary": "AI-native EHS, medical device compliance, and quality management SaaS platform for German medical and dental practices. Architected the greenfield platform automating workplace risk assessments, hazardous substance registers, medical device reprocessing, and staff training.",
+      "url": "https://cleverqm.de",
+      "keywords": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "AI SDK",
+        "AI Agents",
+        "Vercel AI Gateway",
+        "MCP",
+        "Supabase",
+        "PostgreSQL",
+        "PGVector",
+        "TanStack Query",
+        "Tailwind",
+        "Python",
+        "Whisper",
+        "Microsoft Presidio",
+        "Stripe",
+        "WhatsApp Flows"
+      ],
+      "highlights": [
+        "Architected a platform unifying an internal AI ops workbench, a multi-tenant LMS, a public marketing/checkout platform with Stripe, and a standalone MCP server",
+        "Built autonomous agents on durable Vercel Workflows with human-in-the-loop pause/resume hooks and Supabase Realtime state sync for Safety Data Sheet (SDS) extraction and medical device intake",
+        "Engineered a medical device risk classification and reprocessing module that evaluates manufacturer IFUs against location-specific equipment to generate reprocessing procedures, backed by headless Chromium + SingleFile archival of cited web/PDF sources",
+        "Designed a context-engineered risk assessment wizard and bulk generation pipeline producing workplace hazards and protective measures, routed through Vercel AI Gateway with multi-provider fallbacks, Zero Data Retention, and local LLM support",
+        "Implemented cross-lingual semantic deduplication using PGVector (OpenAI embeddings + canonicalization) alongside deterministic concentration and manufacturer compatibility rules across the substance and device registries",
+        "Built a GPU-accelerated FastAPI microservice wrapping Whisper (with OpenAI fallback) and Microsoft Presidio + Flair NER for medical PII redaction, plus client-side FFmpeg WASM audio chunking for automated 5-language LMS quiz generation",
+        "Designed a custom passwordless LMS authentication system, cascading PDF certificate workflows, and encrypted WhatsApp Business Flows"
+      ]
+    },
+    {
       "name": "Aiuris - Digital Legal Assistant",
-      "summary": "Intelligent legal assistant app for lawyers and judges featuring AI-powered legal consultation, extensive legal databases with 1.000.000+ judicial decisions, and integration with Croatia's e-Komunikacija court system.",
+      "summary": "Intelligent legal assistant app for lawyers and judges featuring AI-powered legal consultation, extensive legal databases with 1M+ judicial decisions, and integration with Croatia's e-Komunikacija court system.",
       "url": "https://aiuris.app",
       "keywords": ["React Native", "Expo", ".NET", "PGVector", "AI SDK", "LangGraph", "MCP", "TypeScript"],
       "highlights": [
@@ -515,15 +474,6 @@
       "highlights": [
         "Built centralized member database with automated membership applications and renewals",
         "Implemented admin dashboard with data management and automated email workflows"
-      ]
-    },
-    {
-      "name": "Peoples Place Community Platform",
-      "summary": "Scalable back-office system for a social support project at Peoples Place Community Partnerships based in United Kingdom, applying Clean Architecture and Domain-Driven Design principles.",
-      "keywords": [".NET Core", "React", "Clean Architecture", "DDD"],
-      "highlights": [
-        "Designed and implemented a scalable back-office system following Clean Architecture and DDD principles",
-        "Built case management workflows for community support services"
       ]
     },
     {
