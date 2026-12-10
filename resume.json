@@ -27,48 +27,10 @@
   },
   "work": [
     {
-      "name": "NextLevel Dev",
-      "url": "https://nextlevel.dev",
-      "position": "Software Consultant / Freelance",
-      "startDate": "2023-01-01",
-      "endDate": "",
-      "summary": "Leading strategic software development projects across web, mobile, and cloud platforms while providing technical leadership and consulting services. Specializing in enterprise-grade solutions using .NET ecosystem, modern web technologies, and cloud platforms. Focus on microservices architecture, AI integration, and following industry best practices while promoting a culture of continuous learning and innovation.",
-      "keywords": [
-        "Azure",
-        "AWS",
-        "Vercel",
-        "Microservices",
-        "Software Architecture",
-        "Solution Architecture",
-        "Mobile",
-        "DevOps",
-        "AI",
-        ".NET Core",
-        "Angular",
-        "React",
-        "React Native",
-        "Next.js",
-        "Unity",
-        "Langflow",
-        "LangChain",
-        "Docker",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "highlights": [
-        "Delivering end-to-end software solutions for clients across Belgium, Netherlands, Germany, United Kingdom, United States of America and Croatia - from architecture and development to deployment and maintenance",
-        "Building AI-powered products integrating LLMs, RAG pipelines, vector databases, and custom MCP servers using LangChain, LangGraph, and AI SDK",
-        "Architecting microservices systems with .NET Core, React, and Next.js deployed on Azure, AWS, and Vercel",
-        "Developing cross-platform mobile applications with React Native and Expo, including government and court system integrations",
-        "Providing technical leadership, code reviews, and mentorship across multiple concurrent projects"
-      ],
-      "location": "Zagreb, Croatia"
-    },
-    {
       "name": "PwC",
       "url": "https://www.pwc.com",
-      "position": "Senior AI Engineer",
-      "startDate": "2025-06-01",
+      "position": "Senior AI Engineer (Contract)",
+      "startDate": "2025-07-01",
       "endDate": "",
       "summary": "Core AI team member on SDLC Launch, PwC's AI-native engineering platform that unifies requirements, UI generation, code intelligence and autonomous software delivery into one product.",
       "keywords": [
@@ -109,46 +71,9 @@
       "location": "Prague, Czech Republic"
     },
     {
-      "name": "AI Solutio GmbH",
-      "url": "https://cleverqm.de",
-      "position": "Founding Engineer / Software Architect",
-      "startDate": "2025-05-01",
-      "endDate": "",
-      "summary": "Founding engineer and architect of CleverQM, an AI-native EHS, medical device compliance, and quality management SaaS platform for German medical and dental practices. Architected the greenfield platform automating workplace risk assessments, hazardous substance registers, medical device reprocessing, and staff training.",
-      "keywords": [
-        "TypeScript",
-        "Next.js",
-        "React",
-        "AI SDK",
-        "AI Agents",
-        "Vercel AI Gateway",
-        "MCP",
-        "Supabase",
-        "PostgreSQL",
-        "PGVector",
-        "TanStack Query",
-        "Tailwind",
-        "Python",
-        "Whisper",
-        "Microsoft Presidio",
-        "Stripe",
-        "WhatsApp Flows"
-      ],
-      "highlights": [
-        "Architected a platform unifying an internal AI ops workbench, a multi-tenant LMS, a public marketing/checkout platform with Stripe, and a standalone MCP server",
-        "Built autonomous agents on durable Vercel Workflows with human-in-the-loop pause/resume hooks and Supabase Realtime state sync for Safety Data Sheet (SDS) extraction and medical device intake",
-        "Engineered a medical device risk classification and reprocessing module that evaluates manufacturer IFUs against location-specific equipment to generate reprocessing procedures, backed by headless Chromium + SingleFile archival of cited web/PDF sources",
-        "Designed a context-engineered risk assessment wizard and bulk generation pipeline producing workplace hazards and STOP protective measures, routed through Vercel AI Gateway with multi-provider fallbacks, Zero Data Retention (ZDR), and local LLM support",
-        "Implemented cross-lingual semantic deduplication using PGVector (OpenAI embeddings + canonicalization) alongside deterministic concentration and manufacturer compatibility rules across the substance and device registries",
-        "Built a GPU-accelerated FastAPI microservice wrapping Whisper (with OpenAI fallback) and Microsoft Presidio + Flair NER for medical PII redaction, plus client-side FFmpeg WASM audio chunking for automated 5-language LMS quiz generation",
-        "Designed a custom passwordless LMS authentication system, cascading PDF certificate workflows, and encrypted WhatsApp Business Flows"
-      ],
-      "location": "Stuttgart, Germany"
-    },
-    {
       "name": "TrustNXT GmbH",
       "url": "https://trustnxt.com",
-      "position": "Founding Engineer",
+      "position": "Founding Engineer (Contract)",
       "startDate": "2024-08-01",
       "endDate": "2026-10-31",
       "summary": "Founding full-stack engineer delivering TrustNXT's first C2PA-based trust infrastructure for authenticating digital media. Bootstrapped AWS serverless foundations from scratch, shipped Web/Android/iOS SDKs, a React Native whitelabel app, and multi-tenant backends used in insurer pilots, with recent focus on AI deep research, context engineering, and NVIDIA edge verification.",
@@ -174,8 +99,8 @@
         "Python"
       ],
       "highlights": [
-        "Designed and operated Trust SDK APIs: Protect (ephemeral client certificates via ACM PCA), Inspect (label verification), and RFC3161 TSA",
-        "Implemented security layer with nonce-based HMAC request signing, CSR validation, JWT auth, and signer allow-listing",
+        "Designed and operated Trust SDK APIs: Protect (ephemeral client certificates via AWS Private CA / ACM PCA), Inspect (media provenance verification), and RFC3161 trusted timestamping (TSA)",
+        "Implemented API security layer with nonce-based HMAC request signing, Certificate Signing Request (CSR) validation, JWT auth, and signer allow-listing",
         "Built a multi-tenant whitelabel backend with token lifecycle, secure photo ingestion, inspection pipeline, and React SSR deep-link landing",
         "Deployed full AWS serverless infrastructure with Lambda, DynamoDB, S3, CloudFront, SQS, and SNS",
         "Developed TypeScript Web SDK and Kotlin Android SDK with documented flows (Fumadocs); collaborated on iOS SDK integration and xcframework release packaging",
@@ -188,7 +113,7 @@
     {
       "name": "Jobmatix B.V.",
       "url": "https://jobmatix.com",
-      "position": "Solution Architect / DevOps Engineer",
+      "position": "Solution Architect / DevOps Engineer (Contract)",
       "startDate": "2023-09-01",
       "endDate": "2025-01-31",
       "summary": "As a solution architect and a DevOps engineer, I led migration from monolith to cloud-based microservices architecture on AWS, implementing DevOps practices and AI-powered solutions to drive performance, reliability, and scalability while ensuring cost-effectiveness.",
@@ -208,12 +133,12 @@
         "LangChain",
         "Langflow",
         "Airbyte",
-        "Github Actions"
+        "GitHub Actions"
       ],
       "highlights": [
         "Led migration of monolith system to cloud-based microservices on AWS, with a strategic roadmap ensuring zero disruption to operations",
         "Architected CI/CD pipelines with GitHub Actions and infrastructure as code, implementing zero-downtime deployments",
-        "Built AI-powered solutions with Langflow and LangChain, including pipeline analytics and cost tracking with Langsmith",
+        "Built AI-powered solutions with Langflow and LangChain, including pipeline analytics and cost tracking with LangSmith",
         "Deployed Airbyte for data ingestion and transformation pipelines",
         "Established code quality, security, and scalability best practices while mentoring the development team"
       ],
@@ -221,10 +146,11 @@
     },
     {
       "name": "Notch",
+      "url": "https://wearenotch.com",
       "position": "Principal Software Engineer",
       "startDate": "2022-09-01",
       "endDate": "2024-08-30",
-      "summary": "Principal Software Engineer with deep technical expertise in designing and delivering high-performance, scalable systems. As a tech lead, I drove the development of D2C services on a global multi-tenant eCommerce platform, architected a reporting solution for Croatian Railways, and implemented advanced DevOps practices on a greenfield EPR project.",
+      "summary": "Principal Software Engineer with deep technical expertise in designing and delivering high-performance, scalable systems. As a tech lead, I drove the development of D2C services on a global multi-tenant eCommerce platform, architected a reporting solution for Croatian Railways, and implemented advanced DevOps practices on a greenfield Extended Producer Responsibility (EPR) compliance project.",
       "keywords": [
         ".NET",
         "Azure",
@@ -248,16 +174,17 @@
         "Optimized platform performance through microservices tuning and caching strategies, achieving 99.9% availability",
         "Mentored multiple developers, reducing technical debt and improving code quality through centralized configuration management",
         "Architected a reporting application for Croatian Railways using .NET and React",
-        "Implemented DevOps practices on a greenfield EPR project as a subcontractor for GS1"
+        "Implemented DevOps practices on a greenfield Extended Producer Responsibility (EPR) compliance project as a subcontractor for GS1"
       ],
       "location": "Zagreb, Croatia / Amsterdam, Netherlands"
     },
     {
       "name": "KING ICT",
+      "url": "https://king-ict.com",
       "position": "Senior Software Engineer",
       "startDate": "2019-07-31",
       "endDate": "2022-09-01",
-      "summary": "Senior Software Engineer and technical lead on GovTech transport systems: electronic toll collection (ENC) for Hrvatske autoceste (HAC) and public transport eTicketing for Promet Split and ZET. Designed service-oriented microservice platforms, containerized deployment, and led React Native mobile products for passengers and ticket inspectors.",
+      "summary": "Senior Software Engineer and technical lead on national GovTech transport systems: electronic toll collection for Croatia's national highway operator (HAC) and public transit eTicketing for municipal operators (Promet Split, ZET). Designed service-oriented microservice platforms, containerized deployment, and led React Native mobile apps for passengers and ticket inspectors.",
       "keywords": [
         ".NET Framework",
         ".NET Core",
@@ -285,7 +212,7 @@
         "React Native"
       ],
       "highlights": [
-        "Architected SOA microservice platforms for HAC ENC and Promet Split eTicketing with 20+ bounded-context services with RabbitMQ/MassTransit ESB, REST APIs, database-per-service, and Keycloak IAM",
+        "Architected SOA microservice platforms for highway tolling (HAC) and transit eTicketing (Promet Split) with 20+ bounded-context services using RabbitMQ/MassTransit, REST APIs, database-per-service, and Keycloak identity management (IAM)",
         "Designed containerized ENC deployment: Docker Compose local stack (25+ service images), OKD/OpenShift production manifests, and Jenkins CI/CD pipelines",
         "Led vehicle and fleet integration for eTicketing: gRPC streaming to on-board units, GTFS timetable sync, and event-driven integrations",
         "Delivered React Native passenger and inspection apps with Firebase push, Google Maps APIs, and real-time trip planning; built portals and backoffice with .NET Core, React, and Angular",
@@ -296,10 +223,11 @@
     },
     {
       "name": "KING ICT",
+      "url": "https://king-ict.com",
       "position": "Full Stack Developer",
       "startDate": "2018-11-30",
       "endDate": "2019-07-31",
-      "summary": "Full-stack developer on Jedinstveno upravno mjesto (JUM) for FINA within the national e-Građani platform, serving millions of citizens through a service-oriented multi-application architecture on shared Tomcat infrastructure.",
+      "summary": "Full-stack developer on Croatia's national one-stop citizen portal (e-Građani / Jedinstveno upravno mjesto) for the state financial agency (FINA), serving millions of citizens via a service-oriented multi-application architecture on shared Tomcat infrastructure.",
       "keywords": [
         "Java",
         "Spring Boot",
@@ -316,20 +244,21 @@
         "REST"
       ],
       "highlights": [
-        "Developed government digital services for Jedinstveno upravno mjesto (JUM), unifying citizen forms and requests into independently deployable Spring Boot applications",
-        "Implemented NIAS (eIDAS) SAML authentication with digital certificates and cryptographic identity verification",
-        "Integrated Internet Payment Gateway (IPG) and OKP (SOAP/GSB) and SRS (REST) government back-end services",
+        "Developed citizen digital services unifying government forms and requests into independently deployable Spring Boot applications",
+        "Implemented national eIDAS / SAML single sign-on (NIAS) with digital certificates and cryptographic identity verification",
+        "Integrated payment gateway (IPG) and national SOAP/REST government back-end registries and messaging buses",
         "Built React frontends embedded in WAR deployments with shared Gradle libraries for security, signing, and cross-service domain logic"
       ],
       "location": "Zagreb, Croatia"
     },
     {
       "name": "NextLevel Dev (self-employed)",
+      "url": "https://nextlevel.dev",
       "position": "Unity Game Developer",
       "startDate": "2013-12-31",
       "endDate": "2020-01-31",
       "summary": "Cross-platform game development implementing own ideas and solutions",
-      "keywords": ["Unity", "C#", "WebGL", "Android", "iOS", "PC", "Three.js", "PHP", "Go", "Nest.js"],
+      "keywords": ["Unity", "C#", "WebGL", "Android", "iOS", "PC", "Three.js", "PHP", "Go"],
       "highlights": [
         "Founded and managed a dedicated development team for game development",
         "Developed and published over 20 web, mobile and PC games with over 5 million players in total",
@@ -412,7 +341,7 @@
   "skills": [
     {
       "name": "AI & ML",
-      "keywords": ["LangChain", "LangGraph", "RAG Pipelines", "Vector Databases", "PGVector", "Prompt Engineering", "Context Engineering", "AI SDK", "Langflow", "MCP", "LLM Integration"]
+      "keywords": ["LangChain", "LangGraph", "RAG", "Vector Databases", "PGVector", "AI SDK", "Prompt Engineering", "Context Engineering", "Langflow", "MCP", "Agentic Workflows", "Langfuse", "LLM Integration"]
     },
     {
       "name": "Software Architecture",
@@ -429,7 +358,7 @@
         "REST API",
         "GraphQL",
         "Angular",
-        "Nest.js",
+        "NestJS",
         "Tailwind",
         "TanStack",
         "Web3.js",
@@ -439,11 +368,11 @@
     },
     {
       "name": "Cloud & DevOps",
-      "keywords": ["Azure", "AWS", "Vercel", "Docker", "Kubernetes", "CI/CD", "Terraform", "AWS CDK", "SST", "GitHub Actions", "Azure DevOps", "GCP", "Helm"]
+      "keywords": ["Azure", "AWS", "Vercel", "Docker", "Kubernetes", "CI/CD", "Terraform", "AWS CDK", "SST", "GCP", "Helm", "GitHub Actions", "Azure DevOps"]
     },
     {
       "name": "Programming Languages",
-      "keywords": ["C#", ".NET", "JavaScript", "TypeScript", "Java", "Unity", "PHP", "Go", "Python"]
+      "keywords": ["C#", ".NET",  "Java", "JavaScript", "TypeScript","Unity", "PHP", "Go", "Python"]
     },
     {
       "name": "Mobile Development",
@@ -451,11 +380,11 @@
     },
     {
       "name": "Security & Trust",
-      "keywords": ["C2PA", "PKI", "HMAC", "JWT", "OAuth", "Keycloak", "eIDAS", "Sigstore", "in-toto", "Cosign"]
+      "keywords": ["C2PA", "PKI", "HMAC", "JWT", "OAuth", "Keycloak", "eIDAS", "Sigstore", "Cosign"]
     },
     {
       "name": "Database Technologies",
-      "keywords": ["SQL", "NoSQL", "MSSQL", "PostgreSQL", "Supabase", "MongoDB", "Redis", "AWS RDS", "DynamoDB", "PGVector", "Prisma"]
+      "keywords": ["SQL", "NoSQL", "MSSQL", "PostgreSQL", "Supabase", "MongoDB", "Redis", "Prisma", "AWS RDS", "DynamoDB"]
     }
   ],
   "languages": [
@@ -484,16 +413,49 @@
   "references": [],
   "projects": [
     {
-      "name": "Aiuris - Digital Legal Assistant",
-      "summary": "Intelligent legal assistant app for lawyers and judges featuring AI-powered legal consultation, extensive legal databases with 1.000.000+ judicial decisions, and integration with Croatia's e-Komunikacija court system.",
-      "url": "https://aiuris.app",
-      "keywords": ["React Native", "Expo", ".NET", "PGVector", "AI SDK", "LangGraph", "MCP", "TypeScript"],
+      "name": "CleverQM (AI Solutio GmbH)",
+      "summary": "AI-native Environment, Health & Safety (EHS), medical device compliance, and quality management SaaS platform for German medical and dental practices. Architected the greenfield platform automating workplace risk assessments, hazardous substance registers, medical device sterilization/reprocessing, and staff training.",
+      "url": "https://cleverqm.de",
+      "keywords": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "AI SDK",
+        "AI Agents",
+        "Vercel AI Gateway",
+        "MCP",
+        "Supabase",
+        "PostgreSQL",
+        "PGVector",
+        "TanStack Query",
+        "Tailwind",
+        "Python",
+        "Whisper",
+        "Microsoft Presidio",
+        "Stripe",
+        "WhatsApp Flows"
+      ],
       "highlights": [
-        "Built AI-powered legal assistant with intelligent document drafting and legal consultation using RAG pipelines and vector databases",
+        "Architected a unified platform spanning an internal AI ops workbench, multi-tenant Learning Management System (LMS), Stripe checkout/marketing site, and standalone Model Context Protocol (MCP) server",
+        "Built human-in-the-loop autonomous agents (durable Vercel Workflows + Supabase Realtime) for Safety Data Sheet (SDS) extraction and medical device onboarding",
+        "Engineered a medical device risk-classification and sterilization module evaluating manufacturer Instructions for Use (IFUs) against clinic equipment, backed by archived web/PDF audit evidence (headless Chromium + SingleFile)",
+        "Designed a context-engineered risk assessment wizard and bulk generation pipeline producing workplace hazards and protective measures, routed through Vercel AI Gateway with multi-provider fallbacks, Zero Data Retention, and local LLM support",
+        "Implemented cross-lingual semantic deduplication using PGVector embeddings alongside deterministic chemical concentration and manufacturer compatibility rules across substance and device registries",
+        "Built a GPU-accelerated FastAPI microservice for medical data redaction and 5-language LMS quiz generation, combining Whisper, Microsoft Presidio + Flair Named Entity Recognition (NER) for personal data (PII) redaction, and client-side WebAssembly (FFmpeg WASM) audio chunking",
+        "Designed a custom passwordless LMS authentication system, cascading PDF certificate workflows, and encrypted WhatsApp Business Flows"
+      ]
+    },
+    {
+      "name": "Aiuris - Digital Legal Assistant",
+      "summary": "Intelligent legal assistant app for lawyers and judges featuring AI-powered legal consultation, extensive legal databases with 1M+ judicial decisions, and integration with Croatia's e-Komunikacija court system.",
+      "url": "https://aiuris.app",
+      "keywords": ["LangGraph", "LangChain", "Python", "MCP", "PGVector", "Next.js", "React Native", "Expo", ".NET", "AI SDK", "Langfuse", "TypeScript"],
+      "highlights": [
+        "Built AI-powered legal assistant with intelligent document drafting and legal consultation using PGVector RAG pipelines and post-generation citation verification",
         "Integrated with e-Komunikacija court system for real-time case synchronization and automated deadline tracking",
         "Digitalized 1M+ judicial practice documents and 3M+ court notices from e-Oglasna archive",
         "Developed cross-platform mobile app (iOS, Android) with biometric authentication and device integrity checks",
-        "Built .NET backend with Marten/WolverineFx and custom MCP server for legal knowledge retrieval"
+        "Implemented a stateful LangGraph agent with tiered LLM routing, fallback quotas, and rolling token-threshold conversation summarization, paired with a .NET backend (Marten/WolverineFx) and custom MCP server for legal knowledge retrieval"
       ]
     },
     {
@@ -515,15 +477,6 @@
       "highlights": [
         "Built centralized member database with automated membership applications and renewals",
         "Implemented admin dashboard with data management and automated email workflows"
-      ]
-    },
-    {
-      "name": "Peoples Place Community Platform",
-      "summary": "Scalable back-office system for a social support project at Peoples Place Community Partnerships based in United Kingdom, applying Clean Architecture and Domain-Driven Design principles.",
-      "keywords": [".NET Core", "React", "Clean Architecture", "DDD"],
-      "highlights": [
-        "Designed and implemented a scalable back-office system following Clean Architecture and DDD principles",
-        "Built case management workflows for community support services"
       ]
     },
     {
